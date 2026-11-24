@@ -5,10 +5,6 @@
 
 rq.log("Chest Safe luck: explode still happens; next red gets +this attempt's %")
 
-if not rq.chest.install() then
-  error("chest-safe-luck: rq.chest.install failed (see logs/rqmod.log)")
-end
-
 rq.chest.on_attempt(function(info)
   local pity = rq.chest.get("pity") or 0
   local base = info.base_pct or 30

@@ -36,7 +36,7 @@ that also sets it, the one that loads last decides.
 
 ## Install
 
-Needs [RQ MOD](https://github.com/RQ-Modding/RQ-Mod) with loader **0.2.0** or newer. Extract the
+Needs [RQ MOD](https://github.com/RQ-Modding/RQ-Mod) with loader **2.35.0** or newer. Extract the
 release zip into the game's `mods` folder, so that you have `mods/chest-safe-luck/mod.json`.
 
 ## License
